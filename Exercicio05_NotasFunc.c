@@ -14,9 +14,9 @@ int main (){
 		
 		m = m + notas[i];
 	}
+	m /= 15;
 	
 	printf("\nMedia Geral: %.2f", m);
 	
 	return 0;
 }
-

@@ -23,7 +23,6 @@ int main (){
 	printf("\n\t= Valores do vetor =\n");
 	for (int i = 0; i < 10; i++){
 		printf("\nValor %i: %i", i+1, vet[i]);
-	
 	}
 	
 	printf("\n");

@@ -16,7 +16,7 @@ int main (){
 			j++;
 		}
 	}
-	
+		
 	
 	printf("\n\t= Valores do vetor 1 =");
 	for (int i = 0; i < 5; i++){
@@ -25,6 +25,7 @@ int main (){
 	}
 	
 	printf("\n\t= Valores Pares =");
+
 	for (int i = 0; i < j; i++){
 		printf("\nValor %d: %d", i+1, vetPares[i]);
 		
